@@ -44,7 +44,7 @@ services:
   postgres:
     # Pinned exactly (never "latest"). Keep in sync with pgtest.Image, so
     # integration tests run against the same server version.
-    image: postgres:16.15-alpine3.24
+    image: postgres:16.16-alpine3.24
     environment:
       POSTGRES_USER: ${POSTGRES_USER:-uptime}
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-uptime}
